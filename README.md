@@ -1,3 +1,5 @@
+![AI-ASSISTANT-ANTIGRAVITY — project banner](assets/banner.svg)
+
 # 🚀 AI-ASSISTANT-ANTIGRAVITY
 
 ![Antigravity](https://img.shields.io/badge/Google_Antigravity-Google-4285F4?style=for-the-badge&logo=google)
